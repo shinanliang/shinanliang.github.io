@@ -532,10 +532,10 @@
                 </button>
               </article>
               <article class="project right" style="--cover-top:19%">
-                <button class="project-open cursor-interaction" type="button" data-project="sketch">
+                <a class="project-open cursor-interaction" href="pages/sketcheye.html" data-project="sketch">
                   <span class="cover" aria-hidden="true"></span>
                   <span class="note"><span class="note-title">Sketcheye</span><span class="note-type">Robotic drawing</span><span class="note-year">2024–2025</span></span>
-                </button>
+                </a>
               </article>
             </div>
           </details>
@@ -643,13 +643,20 @@
   const profileLink = root.querySelector('.name-link');
   const profileBack = profile.querySelector('.detail-return');
 
-  profileLink.addEventListener('click', event => {
-    event.preventDefault();
+  function showProfile() {
     board.hidden = true;
     profile.hidden = false;
     profileBack.focus();
+  }
+  profileLink.addEventListener('click', event => {
+    event.preventDefault();
+    showProfile();
   });
+  if (location.hash === '#sj-profile') showProfile();
   profileBack.addEventListener('click', () => {
+    if (location.hash === '#sj-profile') {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
     profile.hidden = true;
     board.hidden = false;
     profileLink.focus();
@@ -661,7 +668,6 @@
     scam: ['ScamGo', '2024–2025', 'An anti-fraud mobile app that helps older adults identify and respond to online scams.'],
     patch: ['PatchGrow', '2021–2025', 'A modular planting system for underused public spaces in older neighborhoods.'],
     foco: ['FOCO', '2025', 'An attention training prototype combining VR, a pressure-sensitive handheld device and EEG sensing.'],
-    sketch: ['Sketcheye', '2024–2025', 'An accessible robotic drawing tool that translates voice and gesture input into tactile drawings.'],
     senso: ['Senso'],
     serve: ['1st Serve'],
     other: ['Other Works', '', 'Architecture']
@@ -793,7 +799,10 @@
   viewport.addEventListener('lostpointercapture', endDrag);
   viewport.addEventListener('pointerleave', event => { if (!dragged) endDrag(event) });
   viewport.addEventListener('click', event => {
-    if (dragged && event.detail > 0) event.stopPropagation();
+    if (dragged && event.detail > 0) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
     dragged = false;
   }, true);
 
@@ -825,7 +834,7 @@
     draw();
   });
 
-  root.querySelectorAll('[data-project]').forEach(button => {
+  root.querySelectorAll('button[data-project]').forEach(button => {
     button.addEventListener('click', () => {
       previousProject = button;
       detail.dataset.project = button.dataset.project;
@@ -840,7 +849,13 @@
       back.focus();
     });
   });
+  if (location.hash === '#senso') {
+    root.querySelector('button[data-project="senso"]').click();
+  }
   back.addEventListener('click', () => {
+    if (location.hash === '#senso') {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
     detail.hidden = true;
     board.hidden = false;
     previousProject.focus();
