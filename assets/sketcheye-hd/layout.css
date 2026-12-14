@@ -160,45 +160,30 @@ body { margin:0; background:white; }
 .layer-153 {position:absolute;border-color:#ff7d00;border-width:1.679px;border-style:solid;left:320.96px;width:48.678px;height:48.678px;top:2473.6px}
 .layer-154 {word-break:break-word;position:absolute;font-family:"IBM Plex Mono";font-weight:400;line-height:normal;left:379px;font-style:normal;font-size:24px;color:black;top:2839px;letter-spacing:-0.408px;white-space:nowrap}
 .layer-155 {word-break:break-word;position:absolute;font-family:"IBM Plex Mono";font-weight:400;line-height:normal;left:867px;font-style:normal;font-size:24px;color:black;top:2841px;letter-spacing:-0.408px;white-space:nowrap}
-.layer-156 {position:absolute;display:contents;left:350px;top:3554px}
-.layer-157 {position:absolute;display:flex;height:209.761px;align-items:center;justify-content:center;left:314.26px;top:3506.47px;width:322.469px}
-.layer-158 {height:322.469px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:35.735px 47.534px;mask-size:161px 69px;position:relative;width:209.761px}
-.layer-159 {position:absolute;inset:0;max-width:none;object-position:bottom;pointer-events:none;width:100%;height:100%}
-.layer-160 {position:absolute;display:contents;left:203px;top:3637px}
-.layer-161 {position:absolute;display:flex;height:173.962px;align-items:center;justify-content:center;left:166.55px;top:3590.16px;width:254.686px}
-.layer-162 {flex:none;transform:rotate(96deg)}
-.layer-163 {height:240.36px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:36.448px 46.835px;mask-size:133px 57px;position:relative;width:149.658px}
-.layer-164 {position:absolute;display:contents;left:375px;top:3793px}
-.layer-165 {position:absolute;display:flex;height:131.675px;align-items:center;justify-content:center;left:343.65px;top:3770.8px;width:184.666px}
-.layer-166 {height:184.666px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:31.354px 22.203px;mask-size:111.02px 47.58px;position:relative;width:131.675px}
-.layer-167 {position:absolute;display:contents;left:232px;top:3713px}
-.layer-168 {position:absolute;display:flex;height:191.689px;align-items:center;justify-content:center;left:200.53px;top:3662.72px;width:292.325px}
-.layer-169 {height:292.325px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:31.47px 50.284px;mask-size:165px 70.714px;position:relative;width:191.689px}
-.layer-170 {position:absolute;display:contents;left:calc(50% - 0.08px);top:3637px;transform:translateX(-50%)}
-.layer-171 {position:absolute;display:flex;height:314.46px;align-items:center;justify-content:center;left:calc(50% + 13.78px);top:3543.4px;width:508.376px;transform:translateX(-50%)}
-.layer-172 {height:508.376px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:91.408px 93.604px;mask-size:297.836px 127.644px;position:relative;width:314.46px}
-.layer-173 {position:absolute;display:contents;left:264px;top:3880px}
-.layer-174 {position:absolute;display:flex;height:84.557px;align-items:center;justify-content:center;left:249.83px;top:3858.88px;width:125.875px}
-.layer-175 {height:125.875px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:14.164px 21.116px;mask-size:71.521px 30.652px;position:relative;width:84.557px}
-.layer-176 {position:absolute;display:contents;left:930px;top:3586px}
-.layer-177 {position:absolute;display:flex;height:183.012px;align-items:center;justify-content:center;left:903.82px;top:3548.32px;width:283.668px}
-.layer-178 {height:283.668px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:26.184px 37.681px;mask-size:164.855px 70.652px;position:relative;width:183.012px}
-.layer-179 {position:absolute;display:contents;left:964px;top:3770px}
-.layer-180 {position:absolute;display:flex;height:131.844px;align-items:center;justify-content:center;left:933.98px;top:3738.6px;width:196.952px}
-.layer-181 {height:196.952px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:30.018px 31.403px;mask-size:109.846px 51px;position:relative;width:131.844px}
-.layer-182 {position:absolute;display:contents;left:1022px;top:3860px}
-.layer-183 {position:absolute;display:flex;height:98.443px;align-items:center;justify-content:center;left:1007.94px;top:3843.56px;width:142.071px}
-.layer-184 {height:142.071px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:14.059px 16.443px;mask-size:82px 35.143px;position:relative;width:98.443px}
-.layer-185 {position:absolute;display:contents;left:1106px;top:3637px}
-.layer-186 {position:absolute;display:flex;height:68.515px;align-items:center;justify-content:center;left:1097.08px;top:3617.53px;width:99.823px}
-.layer-187 {height:99.823px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:8.918px 19.469px;mask-size:58.521px 25.081px;position:relative;width:68.515px}
-.layer-188 {position:absolute;display:contents;left:1120px;top:3690px}
-.layer-189 {position:absolute;display:flex;height:138.638px;align-items:center;justify-content:center;left:1090.59px;top:3651.36px;width:210.845px}
-.layer-190 {height:210.845px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:29.41px 38.644px;mask-size:123.521px 52.938px;position:relative;width:138.638px}
-.layer-191 {position:absolute;display:contents;left:1095px;top:3774px}
-.layer-192 {position:absolute;display:flex;height:107.985px;align-items:center;justify-content:center;left:1080.43px;top:3747.46px;width:150.946px}
-.layer-193 {height:150.946px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:14.574px 26.538px;mask-size:90.02px 38.58px;position:relative;width:107.985px}
-.layer-194 {word-break:break-word;position:absolute;font-family:"IBM Plex Mono";font-weight:400;line-height:0;left:890px;font-style:normal;color:#333;font-size:20px;text-align:right;top:3802px;letter-spacing:-0.408px;white-space:nowrap;transform:translateX(-100%)}
+/* Crop each portrait original after rotating it into a landscape photo. */
+.motion-sample {
+  position:absolute;
+  overflow:hidden;
+  background:#f2eee5;
+  box-shadow:0 3px 4px #0003;
+}
+.motion-sample-photo {
+  position:absolute;
+  left:calc(-1 * var(--crop-x));
+  top:calc(-1 * var(--crop-y));
+  width:var(--photo-width);
+  aspect-ratio:16 / 9;
+}
+.motion-sample-photo img {
+  position:absolute;
+  left:50%;
+  top:50%;
+  height:var(--photo-width);
+  width:calc(var(--photo-width) * 9 / 16);
+  max-width:none;
+  transform:translate(-50%,-50%) rotate(var(--rotation));
+}
+.layer-194 {word-break:break-word;position:absolute;font-family:"IBM Plex Mono";font-weight:400;line-height:26px;left:890px;font-style:normal;color:#333;font-size:20px;text-align:right;top:3802px;letter-spacing:-0.408px;white-space:nowrap;transform:translateX(-100%)}
 .layer-195 {word-break:break-word;position:absolute;font-family:"IBM Plex Mono";font-weight:400;line-height:normal;left:547px;font-style:normal;color:#333;font-size:20px;top:3608px;letter-spacing:-0.408px;white-space:nowrap}
 .layer-196 {position:absolute;height:675px;left:calc(50% + 0.5px);top:4548px;width:1043px;transform:translateX(-50%)}
 .layer-197 {position:absolute;height:116.45%;left:0;max-width:none;top:-8.79%;width:100%}
