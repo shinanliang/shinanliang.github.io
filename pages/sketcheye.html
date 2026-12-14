@@ -5,40 +5,590 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Sketcheye by Shinan Liang. A robotic drawing tool that turns illustrations into tactile outlines.">
 <title>Sketcheye — Shinan Liang</title>
-<style>
-  body { margin: 0; background: white; }
-  .case-study { width: min(100%, 1440px); margin-inline: auto; }
-  .panel { display: block; width: 100%; height: auto; }
-  .closing { position: relative; }
-  .hit { position: absolute; display: block; }
-  .hit:focus-visible { outline: 2px solid #1b4e79; outline-offset: 2px; }
-  .next { left: 47.7%; top: 15.5%; width: 39.4%; height: 18.5%; }
-  .linkedin { left: 13.65%; top: 62.8%; width: 3.2%; height: 12.5%; }
-  .github { left: 17.85%; top: 62.8%; width: 3.2%; height: 12.5%; }
-  .outlook { left: 22.4%; top: 62.8%; width: 3.2%; height: 12.5%; }
-  .gmail { left: 26.95%; top: 62.8%; width: 3.2%; height: 12.5%; display: grid; place-items: center; }
-  .gmail img { width: 77%; height: auto; display: block; }
-  .profile { left: 13.65%; top: 75%; width: 17%; height: 12.5%; }
-  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
-  /* Insert the showcase video here when ready, between the last image and the footer. */
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;700&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/sketcheye-hd/layout.css">
 </head>
 <body>
-<main class="case-study">
-  <h1 class="sr-only">Sketcheye</h1>
-  <img class="panel" src="../assets/sketcheye/overview.webp" width="1440" height="1990" alt="Sketcheye. Background and opportunities for making images tactile, with a photograph of the drawing robot.">
-  <img class="panel" src="../assets/sketcheye/development.webp" width="1440" height="2085" loading="lazy" alt="Concept, kinematic and physical models, and prototype iterations for drawing materials, pen control, and motion stability.">
-  <img class="panel" src="../assets/sketcheye/testing-showcase.webp" width="1440" height="1205" loading="lazy" alt="Six participants under simulated visual impairment felt robot-drawn outlines and successfully redrew the shapes. The next iteration will refine the pen tip and add a tactile starting cue. A photograph shows the tool in use.">
-  <!-- Future video goes here. -->
-  <footer class="closing" aria-label="Project navigation and contact">
-    <img class="panel" src="../assets/sketcheye/footer.webp" width="1440" height="408" loading="lazy" alt="">
-    <a class="hit next" href="../index.html#senso" aria-label="Next project: Senso"></a>
-    <a class="hit linkedin" href="https://www.linkedin.com/in/shinan-liang/" aria-label="Shinan Liang on LinkedIn"></a>
-    <a class="hit github" href="https://github.com/shinanliang" aria-label="Shinan Liang on GitHub"></a>
-    <a class="hit outlook" href="mailto:sliang327@gatech.edu" aria-label="Email Shinan at Georgia Tech"></a>
-    <a class="hit gmail" href="mailto:shinanl530@gmail.com" aria-label="Email Shinan on Gmail"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg" width="24" height="24" alt=""></a>
-    <a class="hit profile" href="../index.html#sj-profile" aria-label="About Shinan Liang"></a>
-  </footer>
+<main id="sketcheye-page">
+<!-- Video can be inserted between the Showcase image and closing navigation. -->
+    <div class="layer-1" id="sketcheye-artboard" data-node-id="157:549" data-name="Sketcheye">
+      <div class="layer-2" data-node-id="221:8140"></div>
+      <h1 class="layer-3" data-node-id="157:550">
+        Sketcheye
+      </h1>
+      <h2 class="layer-4" data-node-id="157:551" style="font-stretch:100%">
+        01 Background
+      </h2>
+      <h2 class="layer-5" data-node-id="157:552" style="font-stretch:100%">
+        02 Opportunities
+      </h2>
+      <h2 class="layer-6" data-node-id="157:553" style="font-stretch:100%">
+        03 Concept
+      </h2>
+      <h2 class="layer-7" data-node-id="157:554" style="font-stretch:100%">04 Prototyping &amp; Iteration</h2>
+      <h2 class="layer-8" data-node-id="157:555" style="font-stretch:100%">
+        05 User Testing
+      </h2>
+      <h2 class="layer-9" data-node-id="157:556" style="font-stretch:100%">
+        06 Showcase
+      </h2>
+      <div class="layer-10" data-node-id="157:573" data-name="image 3">
+        <div class="layer-11">
+          <img alt="" class="layer-12" src="../assets/sketcheye-hd/b983b75f90e24cc6.webp">
+        </div>
+      </div>
+      <a class="layer-13" data-node-id="157:576" href="../index.html#senso" aria-label="Next project: Senso">
+        Next Project
+      </a>
+      <a class="layer-14" data-node-id="221:8278" href="../index.html#sj-profile" aria-label="About Shinan Liang">
+        Shinan Liang
+      </a>
+      <div class="layer-15" data-node-id="157:577" aria-hidden="true">
+        <div class="layer-16">
+          <img alt="" class="layer-17" src="../assets/sketcheye-hd/09c684cddf15ea32.svg">
+        </div>
+      </div>
+      <div class="layer-18" data-node-id="163:610">
+        <p class="layer-19">How might we turn a visual image</p>
+        <p class="layer-20">into something someone can feel and make?</p>
+      </div>
+      <div class="layer-21" data-node-id="163:612" data-name="Illustration / editable vector">
+        <img alt="" class="layer-22" src="../assets/sketcheye-hd/3d83d2e632224a2d.svg">
+      </div>
+      <p class="layer-23" data-node-id="163:614">
+        Feel the image
+      </p>
+      <p class="layer-24" data-node-id="163:615" style="font-stretch:100%">
+        Translate contours into raised lines that can be explored by touch.
+      </p>
+      <div class="layer-25" data-node-id="163:617" data-name="Illustration / editable vector">
+        <img alt="" class="layer-22" src="../assets/sketcheye-hd/12c957458764086c.svg">
+      </div>
+      <p class="layer-26" data-node-id="163:619">
+        Choose what to draw
+      </p>
+      <p class="layer-27" data-node-id="163:620" style="font-stretch:100%">
+        Generate simple line drawings from a subject of the user’s choice.
+      </p>
+      <div class="layer-28" data-node-id="163:622" data-name="Illustration / editable vector">
+        <img alt="" class="layer-22" src="../assets/sketcheye-hd/d546a9b541daf9d4.svg">
+      </div>
+      <p class="layer-29" data-node-id="163:624">
+        Explore, then recreate
+      </p>
+      <p class="layer-30" data-node-id="163:625" style="font-stretch:100%">
+        Offer a tactile reference for practicing and making a drawing.
+      </p>
+      <p class="layer-31" data-node-id="158:583">
+        2.2 billion
+      </p>
+      <div class="layer-32" data-node-id="158:584" style="font-stretch:100%">
+        <p class="layer-33">people worldwide have</p>
+        <p class="layer-34">near or distance vision impairment.</p>
+      </div>
+      <p class="layer-35" data-node-id="158:586" style="font-stretch:100%">
+        World Health Organization
+      </p>
+      <div class="layer-36" data-node-id="158:587">
+        <div class="layer-37">
+          <div class="layer-38" data-name="Divider / line">
+            <div class="layer-39">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/55a049992957a753.svg">
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="layer-40" data-node-id="158:593">
+        Frequent neglect
+      </p>
+      <p class="layer-41" data-node-id="158:597">
+        Few solutions exist
+      </p>
+      <p class="layer-42" data-node-id="158:604">
+        Rising demand
+      </p>
+      <div class="layer-43" data-node-id="162:607" data-name="image 209">
+        <img alt="" class="layer-44" src="../assets/sketcheye-hd/e0a2f993682333b3.png">
+      </div>
+      <div class="layer-45" data-node-id="167:628">
+        <div class="layer-46">
+          <img alt="" class="layer-17" src="../assets/sketcheye-hd/986c0fdb80c96ca3.svg">
+        </div>
+      </div>
+      <p class="layer-47" data-node-id="175:697">
+        User Input Prompt
+      </p>
+      <p class="layer-48" data-node-id="175:718">
+        AI Image Generation
+      </p>
+      <p class="layer-49" data-node-id="175:720">
+        Robotic Arm Drawing Execution
+      </p>
+      <p class="layer-50" data-node-id="175:722">User Appreciation &amp; Imitation</p>
+      <p class="layer-51" data-node-id="175:724">
+        AI Evaluation
+      </p>
+      <div class="layer-52" data-node-id="176:725" data-name="机械臂侧面 1">
+        <img alt="" class="layer-44" src="../assets/sketcheye-hd/dfc465d5c89fdbef.webp">
+      </div>
+      <p class="layer-53" data-node-id="176:731">
+        01 / Making a line you can feel
+      </p>
+      <p class="layer-54" data-node-id="176:735">
+        Drawing surface
+      </p>
+      <p class="layer-55" data-node-id="176:736" style="font-stretch:100%">
+        cellulose pulp
+      </p>
+      <p class="layer-56" data-node-id="176:737" style="font-stretch:100%">
+        Raised texture forms when wet.
+      </p>
+      <p class="layer-57" data-node-id="176:740">
+        Drawing tip
+      </p>
+      <p class="layer-58" data-node-id="176:741" style="font-stretch:100%">
+        Water brush pen
+      </p>
+      <p class="layer-59" data-node-id="176:742" style="font-stretch:100%">
+        Improved water retention and control.
+      </p>
+      <p class="layer-60" data-node-id="176:745">
+        Custom holder
+      </p>
+      <p class="layer-61" data-node-id="176:746" style="font-stretch:100%">
+        Resin-printed mounting part
+      </p>
+      <p class="layer-62" data-node-id="176:747" style="font-stretch:100%">
+        A stable connection to the arm.
+      </p>
+      <p class="layer-63" data-node-id="176:749">
+        02 / Tuning motion stability
+      </p>
+      <p class="layer-64" data-node-id="176:762">
+        Selected setting
+      </p>
+      <p class="layer-65" data-node-id="176:763">
+        Trial 06 produced the smoothest, most stable motion in this comparison.
+      </p>
+      <div class="layer-66" data-node-id="177:769">
+        <div class="layer-67">
+          <div class="layer-68" data-name="Vector">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/04e43096973f3126.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-69" data-node-id="177:771">
+        <div class="layer-67">
+          <div class="layer-68" data-name="Vector">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/04e43096973f3126.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-70" data-node-id="185:834">
+        <div class="layer-71">
+          <div class="layer-68" data-name="Vector">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/14e28a69600b9404.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-72" data-node-id="177:772">
+        <div class="layer-73">
+          <div class="layer-68" data-name="Vector">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/ed3cd19d9c90e2a8.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-74" data-node-id="178:789" data-name="image 105">
+        <img alt="" class="layer-44" src="../assets/sketcheye-hd/21676841113f7bf8.webp">
+      </div>
+      <div class="layer-75" data-node-id="178:790" data-name="image 108">
+        <div class="layer-11">
+          <img alt="" class="layer-76" src="../assets/sketcheye-hd/a3902db37cf8c879.png">
+        </div>
+      </div>
+      <p class="layer-77" data-node-id="185:825" style="font-stretch:100%">
+        I tested the tool with six participants under simulated visual impairment, asking them to feel robot-drawn outlines and redraw the shapes. Participants successfully reproduced the drawings using tactile feedback. The next iteration will refine the pen tip for better control and add a tactile cue for where to start drawing.
+      </p>
+      <div class="layer-78" data-node-id="185:828" style="container-type:size">
+        <div class="layer-79">
+          <div class="layer-80" data-name="circle-01">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/eaa936ec0481df86.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-81" data-node-id="185:830" style="container-type:size">
+        <div class="layer-82">
+          <div class="layer-80" data-name="circle-01">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/6c82e0939535342e.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-83" data-node-id="185:831" style="container-type:size">
+        <div class="layer-84">
+          <div class="layer-80" data-name="circle-01">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/602a179d54ffb621.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-85" data-node-id="185:832" style="container-type:size">
+        <div class="layer-86">
+          <div class="layer-80" data-name="circle-01">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/aefd3e6d3fa8b126.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-87" data-node-id="185:833" style="container-type:size">
+        <div class="layer-88">
+          <div class="layer-80" data-name="circle-01">
+            <img alt="" class="layer-22" src="../assets/sketcheye-hd/ac7ab6f14a2a1755.svg">
+          </div>
+        </div>
+      </div>
+      <div class="layer-89" data-node-id="188:837">
+        <div class="layer-90" data-node-id="188:838">
+          <div class="layer-91" data-node-id="188:839" data-name="操作头展开 1">
+            <div class="layer-11">
+              <img alt="" class="layer-92" src="../assets/sketcheye-hd/e7a8d7f2bef26612.webp">
+            </div>
+          </div>
+          <div class="layer-93" data-node-id="188:840">
+            <div class="layer-94">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/a4f5e4dd479e5def.svg">
+            </div>
+          </div>
+          <div class="layer-95" data-node-id="188:841">
+            <div class="layer-96">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/62643907fbeb91a4.svg">
+            </div>
+          </div>
+          <div class="layer-97" data-node-id="188:842">
+            <div class="layer-98">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/81811ee905a05a6c.svg">
+            </div>
+          </div>
+          <div class="layer-99" data-node-id="188:843">
+            <div class="layer-98">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/81811ee905a05a6c.svg">
+            </div>
+          </div>
+          <div class="layer-100" data-node-id="188:844">
+            <div class="layer-101">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/21b7c1c751b8f635.svg">
+            </div>
+          </div>
+          <div class="layer-102" data-node-id="188:845">
+            <div class="layer-101">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/21b7c1c751b8f635.svg">
+            </div>
+          </div>
+          <div class="layer-103" data-node-id="188:846">
+            <div class="layer-104">
+              <img alt="" class="layer-17" src="../assets/sketcheye-hd/c29b320d45c6731e.svg">
+            </div>
+          </div>
+        </div>
+        <p class="layer-105" data-node-id="188:847">
+          Servo7
+        </p>
+        <p class="layer-106" data-node-id="188:848">
+          Servo Disc
+        </p>
+        <p class="layer-107" data-node-id="188:849">
+          Brush Holder
+        </p>
+        <p class="layer-108" data-node-id="188:850">
+          Screw
+        </p>
+      </div>
+      <div class="layer-109" data-node-id="188:851" data-name="DSCF5172">
+        <div class="layer-11">
+          <img alt="" class="layer-110" src="../assets/sketcheye-hd/75ea43a9a418f268.webp">
+        </div>
+      </div>
+      <div class="layer-111" data-node-id="220:8072">
+        <div class="layer-112" data-node-id="220:8035">
+          <p class="layer-34">1st Axis</p>
+        </div>
+        <div class="layer-113" data-node-id="220:8036">
+          <p class="layer-34">Start point</p>
+        </div>
+        <div class="layer-114" data-node-id="220:8037">
+          <p class="layer-34">α1</p>
+        </div>
+        <div class="layer-115" data-node-id="220:8038">
+          <p class="layer-34">α2</p>
+        </div>
+        <div class="layer-116" data-node-id="220:8039">
+          <p class="layer-34">α3</p>
+        </div>
+        <div class="layer-117" data-node-id="220:8040">
+          <p class="layer-34">α4</p>
+        </div>
+        <div class="layer-118" data-node-id="220:8041">
+          <p class="layer-34">α5</p>
+        </div>
+        <div class="layer-119" data-node-id="220:8042">
+          <p class="layer-34">α6</p>
+        </div>
+        <div class="layer-120" data-node-id="220:8043">
+          <p class="layer-34">2nd Axis</p>
+        </div>
+        <div class="layer-121" data-node-id="220:8044">
+          <p class="layer-34">3rd Axis</p>
+        </div>
+        <div class="layer-122" data-node-id="220:8045">
+          <p class="layer-34">4th Axis</p>
+        </div>
+        <div class="layer-123" data-node-id="220:8046">
+          <p class="layer-34">5th Axis</p>
+        </div>
+        <div class="layer-124" data-node-id="220:8047">
+          <p class="layer-34">6th Axis</p>
+        </div>
+        <div class="layer-125" data-node-id="220:8048">
+          <img alt="" class="layer-22" src="../assets/sketcheye-hd/0e0239f69f903ae0.svg">
+        </div>
+        <div class="layer-126" data-node-id="220:8056">
+          <div class="layer-127">
+            <div class="layer-128">
+              <div class="layer-129">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/9b1ebdab6d3adeb1.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-130" data-node-id="220:8057">
+          <div class="layer-129">
+            <img alt="" class="layer-17" src="../assets/sketcheye-hd/7792908efcf8ffc4.svg">
+          </div>
+        </div>
+        <div class="layer-131" data-node-id="220:8058">
+          <div class="layer-129">
+            <img alt="" class="layer-17" src="../assets/sketcheye-hd/7792908efcf8ffc4.svg">
+          </div>
+        </div>
+        <div class="layer-132" data-node-id="220:8059">
+          <div class="layer-133">
+            <div class="layer-134">
+              <div class="layer-129">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/b9ca04feca09b4fe.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-135" data-node-id="220:8060">
+          <div class="layer-127">
+            <div class="layer-128">
+              <div class="layer-129">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/9b1ebdab6d3adeb1.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-136" data-node-id="220:8061">
+          <div class="layer-127">
+            <div class="layer-128">
+              <div class="layer-129">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/9b1ebdab6d3adeb1.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-137" data-node-id="220:8062">
+          <div class="layer-127">
+            <div class="layer-128">
+              <div class="layer-129">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/9b1ebdab6d3adeb1.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-138" data-node-id="220:8063">
+          <div class="layer-139">
+            <img alt="" class="layer-17" src="../assets/sketcheye-hd/6f1a51494d52dc66.svg">
+          </div>
+        </div>
+        <div class="layer-140" data-node-id="220:8064">
+          <div class="layer-141">
+            <div class="layer-142">
+              <div class="layer-143">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/4fcff4a00c8b5f10.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-144" data-node-id="220:8065">
+          <div class="layer-145">
+            <div class="layer-146">
+              <div class="layer-147">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/edc5e82997a6c048.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-148" data-node-id="220:8066">
+          <div class="layer-145">
+            <div class="layer-146">
+              <div class="layer-147">
+                <img alt="" class="layer-17" src="../assets/sketcheye-hd/edc5e82997a6c048.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="layer-149" data-node-id="220:8067">
+          <div class="layer-150">
+            <img alt="" class="layer-17" height="35.351" src="../assets/sketcheye-hd/0a1df6ede47015a8.png" width="15.782">
+          </div>
+        </div>
+        <div class="layer-151" data-node-id="220:8068">
+          <div class="layer-150">
+            <img alt="" class="layer-17" height="35.351" src="../assets/sketcheye-hd/0a1df6ede47015a8.png" width="15.782">
+          </div>
+        </div>
+        <div class="layer-152" data-node-id="220:8069"></div>
+        <div class="layer-153" data-node-id="220:8070"></div>
+      </div>
+      <p class="layer-154" data-node-id="220:8073">
+        Kinematic Model
+      </p>
+      <p class="layer-155" data-node-id="220:8074">
+        Physical Model
+      </p>
+      <div class="layer-156" data-node-id="220:8078" data-name="Mask group">
+        <div class="layer-157" data-node-id="220:8080">
+          <div class="layer-37">
+            <div class="layer-158" style="mask-image:url(../assets/sketcheye-hd/db3c488df3799a19.svg)" data-name="IMG_5892">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/01021a5e5f34a61b.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-160" data-node-id="220:8081" data-name="Mask group">
+        <div class="layer-161" data-node-id="220:8083">
+          <div class="layer-162">
+            <div class="layer-163" style="mask-image:url(../assets/sketcheye-hd/01c1012323e763c8.svg)" data-name="IMG_5893">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/f63f615090945dd2.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-164" data-node-id="220:8084" data-name="Mask group">
+        <div class="layer-165" data-node-id="220:8086">
+          <div class="layer-37">
+            <div class="layer-166" style="mask-image:url(../assets/sketcheye-hd/6ea667d7e93372d0.svg)" data-name="IMG_5894">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/3006e789a3381354.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-167" data-node-id="220:8087" data-name="Mask group">
+        <div class="layer-168" data-node-id="220:8089">
+          <div class="layer-37">
+            <div class="layer-169" style="mask-image:url(../assets/sketcheye-hd/9278d603e31642c4.svg)" data-name="IMG_5895">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/768eb923429c5de2.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-170" data-node-id="220:8090" data-name="Mask group">
+        <div class="layer-171" data-node-id="220:8092">
+          <div class="layer-37">
+            <div class="layer-172" style="mask-image:url(../assets/sketcheye-hd/4e8879b1f361a5d1.svg)" data-name="IMG_5896">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/0aed22a577c0bd4f.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-173" data-node-id="220:8093" data-name="Mask group">
+        <div class="layer-174" data-node-id="220:8095">
+          <div class="layer-37">
+            <div class="layer-175" style="mask-image:url(../assets/sketcheye-hd/081a4135df1ca768.svg)" data-name="IMG_5897">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/928b1b4fbb809fa7.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-176" data-node-id="220:8096" data-name="Mask group">
+        <div class="layer-177" data-node-id="220:8098">
+          <div class="layer-37">
+            <div class="layer-178" style="mask-image:url(../assets/sketcheye-hd/3b34156cbe3fa7fa.svg)" data-name="IMG_5898">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/77d0b89a716647f1.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-179" data-node-id="220:8099" data-name="Mask group">
+        <div class="layer-180" data-node-id="220:8101">
+          <div class="layer-127">
+            <div class="layer-181" style="mask-image:url(../assets/sketcheye-hd/5251d50a6fc223e3.svg)" data-name="IMG_5899">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/6231937b90aac9cf.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-182" data-node-id="220:8102" data-name="Mask group">
+        <div class="layer-183" data-node-id="220:8104">
+          <div class="layer-127">
+            <div class="layer-184" style="mask-image:url(../assets/sketcheye-hd/0ab37c1a4f6614e8.svg)" data-name="IMG_5900">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/7d2c9649672c66d2.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-185" data-node-id="220:8105" data-name="Mask group">
+        <div class="layer-186" data-node-id="220:8107">
+          <div class="layer-127">
+            <div class="layer-187" style="mask-image:url(../assets/sketcheye-hd/8f80296b2a9b57e7.svg)" data-name="IMG_5901">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/98b90c08e26407d8.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-188" data-node-id="220:8108" data-name="Mask group">
+        <div class="layer-189" data-node-id="220:8110">
+          <div class="layer-127">
+            <div class="layer-190" style="mask-image:url(../assets/sketcheye-hd/cbb4ced5a400e339.svg)" data-name="IMG_5902">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/6b662bdde3a5ce9b.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-191" data-node-id="220:8111" data-name="Mask group">
+        <div class="layer-192" data-node-id="220:8113">
+          <div class="layer-127">
+            <div class="layer-193" style="mask-image:url(../assets/sketcheye-hd/0ca087055cdff48b.svg)" data-name="IMG_5903">
+              <img alt="" class="layer-159" src="../assets/sketcheye-hd/21e61e37190e43c0.webp">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layer-194" data-node-id="220:8120">
+        <p class="layer-33">Voltage: 4.2V</p>
+        <p class="layer-33">Interval: 50</p>
+        <p class="layer-34">Signal Update Rate: T1000</p>
+      </div>
+      <p class="layer-195" data-node-id="221:8141">
+        06
+      </p>
+      <div class="layer-196" data-node-id="157:574" data-name="image 2">
+        <div class="layer-11">
+          <img alt="" class="layer-197" src="../assets/sketcheye-hd/26191e5b3abe56bf.webp">
+        </div>
+      </div>
+      <div class="layer-198" data-node-id="221:8297">
+        <a class="layer-199" href="https://www.linkedin.com/in/shinan-liang/" aria-label="LinkedIn"><img alt="" class="layer-22" src="../assets/sketcheye-hd/df9cd12b9eca3a33.svg"></a>
+        <a class="layer-200" data-node-id="221:8280" data-name="Social" href="https://github.com/shinanliang" aria-label="GitHub"><img alt="" class="layer-22" src="../assets/sketcheye-hd/a8ae78da9e1f29dd.svg"></a>
+        <a class="layer-201" data-node-id="221:8281" data-name="Outlook" href="mailto:sliang327@gatech.edu" aria-label="Email Shinan at Georgia Tech"><img alt="" class="layer-22" src="../assets/sketcheye-hd/f09aa213b0c42314.svg"></a>
+        <a class="gmail" href="mailto:shinanl530@gmail.com" aria-label="Email Shinan on Gmail"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg" alt=""></a>
+      </div>
+    </div>
 </main>
+<script>
+  // Scale the original artboard without rasterizing its text or graphics.
+  const page = document.getElementById('sketcheye-page');
+  new ResizeObserver(([entry]) => {
+    page.style.setProperty('--artboard-scale', entry.contentRect.width / 1440);
+  }).observe(page);
+</script>
 </body>
 </html>
