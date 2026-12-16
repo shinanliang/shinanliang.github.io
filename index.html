@@ -8,7 +8,8 @@
   <style>
     html, body { margin: 0; min-height: 100%; background: #f5f5f5 }
     .cursor-interaction, summary { cursor: pointer }
-  </style>
+  
+</style>
 </head>
 <body>
 <div id="shinan-figjam" lang="en">
@@ -459,6 +460,18 @@
   #shinan-figjam .project-group { grid-template-columns: 1fr }
   #shinan-figjam .project { height: clamp(125px,39cqw,165px) }
 }
+#shinan-figjam .skills {max-height:none;overflow:visible}
+#shinan-figjam .skill-folder h3 {display:flex;gap:.7em;align-items:center;font-size:clamp(14px,1cqw,21px)}
+#shinan-figjam .skill-folder + .skill-folder {border-top:1px solid #e3e6e9;padding-top:15px}
+#shinan-figjam .filters {display:flex;gap:5px;flex-wrap:wrap;padding:clamp(12px,1.5cqw,30px);border-bottom:1px solid #eee}
+#shinan-figjam .filters button {cursor:pointer;border:1px solid transparent;border-radius:5px;background:white;padding:.46em .68em;font-size:clamp(12px,.94cqw,20px)}
+#shinan-figjam .filters button:hover {background:#f4f6f8}
+#shinan-figjam .filters button[aria-pressed=true]{background:#e4f2ff;border-color:#b6d3eb;color:#143e61}
+#shinan-figjam .project-plane {padding:clamp(22px,4cqw,90px) 7%}
+#shinan-figjam .project-plane .project {height:auto;aspect-ratio:1.65;min-height:180px}
+#shinan-figjam .project-plane .note {width:max(110px,32%);min-height:0;aspect-ratio:1}
+#shinan-figjam .project-plane .cover {width:79%;top:12%}
+#shinan-figjam .empty {color:#626e78;text-align:center}
 </style>
 <div class="board" data-view="board">
   <div class="column">
@@ -480,8 +493,8 @@
     <section class="skills-section" aria-labelledby="sj-skills">
       <h2 class="label" id="sj-skills">Skills</h2>
       <div class="frame skills" aria-label="Skill folders">
-        <details class="skill-folder" name="sj-skill-folders">
-          <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>Design</span></summary>
+        <section class="skill-folder">
+          <h3><i class="folder-icon" aria-hidden="true"></i><span>Design</span></h3>
           <div class="folder-content">
             <div class="tool-grid">
               <button class="tool cursor-interaction" type="button" data-tool="Rhino" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/rhinoceros.svg"></span><span class="tool-name">Rhino</span></button>
@@ -490,15 +503,15 @@
             </div>
             <ul class="skill-tags"><li>Wireframing</li><li>Prototyping</li><li>Interaction design</li></ul>
           </div>
-        </details>
-        <details class="skill-folder" name="sj-skill-folders">
-          <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>Research</span></summary>
+        </section>
+        <section class="skill-folder">
+          <h3><i class="folder-icon" aria-hidden="true"></i><span>Research</span></h3>
           <div class="folder-content">
             <ul class="skill-tags"><li>User interviews</li><li>Surveys</li><li>Usability testing</li><li>Observation</li><li>Affinity mapping</li></ul>
           </div>
-        </details>
-        <details class="skill-folder" name="sj-skill-folders">
-          <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>Development</span></summary>
+        </section>
+        <section class="skill-folder">
+          <h3><i class="folder-icon" aria-hidden="true"></i><span>Development</span></h3>
           <div class="folder-content">
             <div class="tool-grid">
               <button class="tool cursor-interaction" type="button" data-tool="Unity" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/unity.svg"></span><span class="tool-name">Unity</span></button>
@@ -509,69 +522,23 @@
               <button class="tool cursor-interaction" type="button" data-tool="JavaScript" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/javascript.svg" data-icon-fallback><span class="tool-glyph" aria-hidden="true" hidden>JS</span></span><span class="tool-name">JavaScript</span></button>
             </div>
           </div>
-        </details>
+        </section>
       </div>
     </section>
   </div>
   <section class="column" aria-labelledby="sj-projects">
     <h2 class="label" id="sj-projects">Projects</h2>
     <div class="frame projects">
+      <div class="filters" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">UX</button><button type="button" aria-pressed="false">Product</button><button type="button" aria-pressed="false">Research</button><button type="button" aria-pressed="false">Other Works</button></div>
       <div class="viewport" role="region" tabindex="0" aria-label="Projects canvas" aria-describedby="sj-canvas-hint">
         <div class="project-plane">
-          <details class="project-folder" open>
-            <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>Selected Projects</span><span class="folder-count" aria-hidden="true">4</span></summary>
-            <div class="project-group">
-              <article class="project">
-                <button class="project-open cursor-interaction" type="button" data-project="scam">
-                  <span class="cover" aria-hidden="true"></span>
-                  <span class="note"><span class="note-title">ScamGo</span><span class="note-type">Anti-fraud app</span><span class="note-year">2024–2025</span></span>
-                </button>
-              </article>
-              <article class="project right">
-                <button class="project-open cursor-interaction" type="button" data-project="patch">
-                  <span class="cover" aria-hidden="true"></span>
-                  <span class="note"><span class="note-title">PatchGrow</span><span class="note-type">Urban greening</span><span class="note-year">2021–2025</span></span>
-                </button>
-              </article>
-              <article class="project" style="--cover-top:19%">
-                <button class="project-open cursor-interaction" type="button" data-project="foco">
-                  <span class="cover" aria-hidden="true"></span>
-                  <span class="note"><span class="note-title">FOCO</span><span class="note-type">Attention training</span><span class="note-year">2025</span></span>
-                </button>
-              </article>
-              <article class="project right" style="--cover-top:19%">
+          <article class="project" data-category="Research" style="--cover-top:19%">
                 <a class="project-open cursor-interaction" href="pages/sketcheye.html" data-project="sketch">
                   <span class="cover" aria-hidden="true"><img src="assets/sketcheye-hd/b983b75f90e24cc6.webp" alt="" draggable="false"></span>
                   <span class="note"><span class="note-title">Sketcheye</span><span class="note-type">Robotic drawing</span><span class="note-year">2024–2025</span></span>
                 </a>
               </article>
-            </div>
-          </details>
-          <details class="project-folder" open>
-            <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>More Projects</span><span class="folder-count" aria-hidden="true">2</span></summary>
-            <div class="project-group">
-              <article class="project" style="--cover-top:18%">
-                <button class="project-open cursor-interaction" type="button" data-project="senso">
-                  <span class="cover" aria-hidden="true"></span><span class="note"><span class="note-title">Senso</span></span>
-                </button>
-              </article>
-              <article class="project right" style="--cover-top:23%">
-                <button class="project-open cursor-interaction" type="button" data-project="serve">
-                  <span class="cover" aria-hidden="true"></span><span class="note"><span class="note-title">1st Serve</span></span>
-                </button>
-              </article>
-            </div>
-          </details>
-          <details class="project-folder" open>
-            <summary class="cursor-interaction"><i class="folder-icon" aria-hidden="true"></i><span>Other Work</span><span class="folder-count" aria-hidden="true">1</span></summary>
-            <div class="project-group">
-              <article class="project" style="--cover-top:21%">
-                <button class="project-open cursor-interaction" type="button" data-project="other">
-                  <span class="cover" aria-hidden="true"></span><span class="note"><span class="note-title">Other Works</span><span class="note-type">Architecture</span></span>
-                </button>
-              </article>
-            </div>
-          </details>
+          <p class="empty" role="status" hidden>No projects in this category yet.</p>
         </div>
       </div>
       <div class="canvas-tools">
@@ -672,14 +639,6 @@
   const viewport = root.querySelector('.viewport');
   const plane = viewport.querySelector('.project-plane');
   const zoomLevel = root.querySelector('.zoom-level');
-  const projects = {
-    scam: ['ScamGo', '2024–2025', 'An anti-fraud mobile app that helps older adults identify and respond to online scams.'],
-    patch: ['PatchGrow', '2021–2025', 'A modular planting system for underused public spaces in older neighborhoods.'],
-    foco: ['FOCO', '2025', 'An attention training prototype combining VR, a pressure-sensitive handheld device and EEG sensing.'],
-    senso: ['Senso'],
-    serve: ['1st Serve'],
-    other: ['Other Works', '', 'Architecture']
-  };
   const skills = {
     Rhino: '3D modeling and spatial design.',
     Unity: 'Interactive prototyping with Unity and C#.',
@@ -697,7 +656,7 @@
   let fitting = false;
   let drag;
   let dragged = false;
-  let previousProject;
+
 
   function clamp(value, min, max) {
     return Math.max(min, Math.min(max, value));
@@ -842,32 +801,17 @@
     draw();
   });
 
-  root.querySelectorAll('button[data-project]').forEach(button => {
-    button.addEventListener('click', () => {
-      previousProject = button;
-      detail.dataset.project = button.dataset.project;
-      const [name, period = '', description = ''] = projects[button.dataset.project];
-      detail.querySelector('h2').textContent = name;
-      detail.querySelector('.period').textContent = period;
-      detail.querySelector('.period').hidden = !period;
-      detail.querySelector('.detail-description').textContent = description;
-      detail.querySelector('.detail-description').hidden = !description;
-      board.hidden = true;
-      detail.hidden = false;
-      back.focus();
+  const filters = root.querySelectorAll('.filters button');
+  filters.forEach(button => button.addEventListener('click', () => {
+    filters.forEach(item => item.setAttribute('aria-pressed', item === button));
+    const category = button.textContent;
+    plane.querySelectorAll('.project').forEach(card => {
+      card.hidden = category !== 'All' && category !== card.dataset.category;
     });
-  });
-  if (location.hash === '#senso') {
-    root.querySelector('button[data-project="senso"]').click();
-  }
-  back.addEventListener('click', () => {
-    if (location.hash === '#senso') {
-      history.replaceState(null, '', location.pathname + location.search);
-    }
-    detail.hidden = true;
-    board.hidden = false;
-    previousProject.focus();
-  });
+    plane.querySelector('.empty').hidden = !!plane.querySelector('.project:not([hidden])');
+    view.x = view.y = 0;
+    fit();
+  }));
 
   root.querySelectorAll('[data-icon-fallback]').forEach(icon => {
     function showFallback() {
