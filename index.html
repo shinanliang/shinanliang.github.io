@@ -72,7 +72,10 @@
 }
 #shinan-figjam .mark {
   display: block;
-  width: max(32px,3.38vw);
+  width: clamp(42px,4.25vw,102px);
+  margin-left: max(-4px,-.18vw);
+  filter: drop-shadow(.55px 0 0 black) drop-shadow(-.55px 0 0 black)
+          drop-shadow(0 .55px 0 black) drop-shadow(0 -.55px 0 black);
   height: auto;
   flex: none;
 }
