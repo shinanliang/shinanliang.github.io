@@ -472,6 +472,16 @@
 #shinan-figjam .project-plane .note {width:max(110px,32%);min-height:0;aspect-ratio:1}
 #shinan-figjam .project-plane .cover {width:79%;top:12%}
 #shinan-figjam .empty {color:#626e78;text-align:center}
+
+#shinan-figjam .social {justify-content:flex-start;gap:12px}
+#shinan-figjam .profile-page .detail-frame {display:flex;align-items:center;gap:5vw}
+#shinan-figjam .portrait {width:min(36%,410px);height:auto}
+#shinan-figjam .profile-page .social {padding-top:0}
+#shinan-figjam [data-tool="Vibe Coding"] .tool-name {white-space:normal}
+@media(max-width:720px){
+ #shinan-figjam .profile-page .detail-frame {flex-direction:column;align-items:flex-start}
+ #shinan-figjam .portrait {width:min(100%,340px)}
+}
 </style>
 <div class="board" data-view="board">
   <div class="column">
@@ -484,8 +494,6 @@
         <p class="bio">I’m a multidisciplinary designer who enjoys solving problems through design and engineering.</p>
         <div class="social" aria-label="Contact">
           <a class="cursor-interaction" aria-label="LinkedIn" href="https://www.linkedin.com/in/shinan-liang/" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/linkedin.svg"></a>
-          <a class="cursor-interaction" aria-label="GitHub: shinanliang" href="https://github.com/shinanliang" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/github.svg"></a>
-          <a class="cursor-interaction" aria-label="Email Shinan at his Georgia Tech address" data-tooltip="sliang327@gatech.edu" href="mailto:sliang327@gatech.edu"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/microsoftoutlook.svg"></a>
           <a class="cursor-interaction" aria-label="Email Shinan at his Gmail address" data-tooltip="shinanl530@gmail.com" href="mailto:shinanl530@gmail.com"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg"></a>
         </div>
       </div>
@@ -517,9 +525,7 @@
               <button class="tool cursor-interaction" type="button" data-tool="Unity" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/unity.svg"></span><span class="tool-name">Unity</span></button>
               <button class="tool cursor-interaction" type="button" data-tool="C#" aria-haspopup="dialog"><span class="tool-icon"><span class="tool-glyph" aria-hidden="true">C#</span></span><span class="tool-name">C#</span></button>
               <button class="tool cursor-interaction" type="button" data-tool="Python" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/python.svg" data-icon-fallback><span class="tool-glyph" aria-hidden="true" hidden>Python</span></span><span class="tool-name">Python</span></button>
-              <button class="tool cursor-interaction" type="button" data-tool="HTML" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/html5.svg" data-icon-fallback><span class="tool-glyph" aria-hidden="true" hidden>HTML</span></span><span class="tool-name">HTML</span></button>
-              <button class="tool cursor-interaction" type="button" data-tool="CSS" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/css3.svg" data-icon-fallback><span class="tool-glyph" aria-hidden="true" hidden>CSS</span></span><span class="tool-name">CSS</span></button>
-              <button class="tool cursor-interaction" type="button" data-tool="JavaScript" aria-haspopup="dialog"><span class="tool-icon"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/javascript.svg" data-icon-fallback><span class="tool-glyph" aria-hidden="true" hidden>JS</span></span><span class="tool-name">JavaScript</span></button>
+              <button class="tool cursor-interaction" type="button" data-tool="Vibe Coding" aria-haspopup="dialog"><span class="tool-icon"><span class="tool-glyph">&lt;/&gt;</span></span><span class="tool-name">Vibe Coding</span></button>
             </div>
           </div>
         </section>
@@ -590,16 +596,17 @@
 <section class="detail profile-page" data-view="profile" id="sj-profile" aria-labelledby="sj-profile-title" hidden>
   <button type="button" class="detail-return cursor-interaction">← Back to board</button>
   <div class="frame detail-frame">
+    <img class="portrait" src="assets/shinan.jpg" alt="Shinan Liang giving a thumbs-up by the water at night">
+    <div>
     <h2 id="sj-profile-title">Shinan Liang</h2>
     <p class="profile-tagline">Design · Engineering · Exploration</p>
     <p class="profile-intro">I’m a multidisciplinary designer who enjoys solving problems through design and engineering.</p>
     <p class="profile-intro">I have a background in architecture and am pursuing a Master of Industrial Design at Georgia Tech. My work brings together user research, prototyping, and engineering across physical spaces, products, and digital experiences.</p>
         <div class="social" aria-label="Contact">
           <a class="cursor-interaction" aria-label="LinkedIn" href="https://www.linkedin.com/in/shinan-liang/" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/linkedin.svg"></a>
-          <a class="cursor-interaction" aria-label="GitHub: shinanliang" href="https://github.com/shinanliang" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/github.svg"></a>
-          <a class="cursor-interaction" aria-label="Email Shinan at his Georgia Tech address" data-tooltip="sliang327@gatech.edu" href="mailto:sliang327@gatech.edu"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/microsoftoutlook.svg"></a>
           <a class="cursor-interaction" aria-label="Email Shinan at his Gmail address" data-tooltip="shinanl530@gmail.com" href="mailto:shinanl530@gmail.com"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg"></a>
         </div>
+    </div>
   </div>
 </section>
 <dialog class="tool-dialog" aria-labelledby="sj-tool-title">
@@ -646,9 +653,7 @@
     'Adobe Creative Cloud': 'Visual communication, graphics and presentation materials.',
     'C#': 'Scripting interactive prototypes in Unity.',
     Python: 'Programming and prototyping with Python.',
-    HTML: 'Structuring content for the web.',
-    CSS: 'Styling web pages and building responsive layouts.',
-    JavaScript: 'Adding interactivity to web prototypes.'
+    'Vibe Coding': 'Building and refining interactive prototypes with AI coding tools.'
   };
 
   const view = { x: 0, y: 0, scale: 1 };
