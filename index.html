@@ -44,7 +44,7 @@
 #shinan-figjam :focus-visible { outline: 2px solid #194f7a; outline-offset: 3px }
 #shinan-figjam .board {
   display: grid;
-  grid-template-columns: 17.11fr 50.49fr 22.77fr;
+  grid-template-columns: minmax(210px, 24fr) 76fr;
   gap: 2.06cqw;
   padding: 1.75cqw 3.58cqw 2.95cqw 1.89cqw;
   align-items: start;
@@ -468,7 +468,7 @@
 #shinan-figjam .filters button:hover {background:#f4f6f8}
 #shinan-figjam .filters button[aria-pressed=true]{background:#e4f2ff;border-color:#b6d3eb;color:#143e61}
 #shinan-figjam .project-plane {min-height:100%;padding:clamp(20px,2.6cqw,60px) 5%;display:flex;flex-wrap:wrap;align-content:flex-start;gap:3cqw 6%}
-#shinan-figjam .project-plane .project {width:47%;height:auto;aspect-ratio:1.76;min-height:145px}
+#shinan-figjam .project-plane .project {width:min(47%,clamp(315px,23vw,560px));height:auto;aspect-ratio:1.76;min-height:145px}
 #shinan-figjam .project-plane .note {width:max(110px,38%);min-height:0;aspect-ratio:1}
 #shinan-figjam .project-plane .cover {width:74%;top:12%}
 #shinan-figjam .empty {width:100%;color:#626e78;text-align:center}
@@ -496,6 +496,27 @@
 @container portfolio (max-width:1050px) {
   #shinan-figjam .project-plane .project {width:min(100%,320px)}
 }
+
+@container portfolio (min-width:761px) {
+  #shinan-figjam [aria-labelledby="sj-about"] {display:flex;flex:1;flex-direction:column;align-items:flex-start}
+  #shinan-figjam .about {flex:1;width:100%}
+}
+#shinan-figjam .profile-page {max-width:1240px;margin:auto;padding-inline:clamp(14px,3vw,40px)}
+#shinan-figjam .credentials {display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(18px,2vw,32px);margin-top:28px}
+#shinan-figjam .credentials>section {display:flex;flex-direction:column;align-items:flex-start;margin:0;min-width:0}
+#shinan-figjam .credentials .label {font-size:15px;margin-bottom:10px}
+#shinan-figjam .credentials .frame {width:100%;flex:1 0 auto;height:auto;overflow:visible;padding:clamp(18px,2.2vw,32px);font-size:14px}
+#shinan-figjam .credentials h3 {font-size:16px;text-transform:none}
+#shinan-figjam .credentials strong {font-size:16px}
+#shinan-figjam .credentials .meta {font-size:13px}
+#shinan-figjam .credentials .summary {font-size:14px}
+#shinan-figjam .credentials .tool-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+#shinan-figjam .credentials .tool-name {white-space:normal;font-size:12px}
+#shinan-figjam .credentials .skill-tags li {font-size:13px}
+#shinan-figjam .credentials .tool {animation:none}
+@container portfolio (max-width:850px) {
+  #shinan-figjam .credentials {grid-template-columns:100%}
+}
 </style>
 <div class="board" data-view="board">
   <div class="column">
@@ -512,6 +533,86 @@
         </div>
       </div>
     </section>
+
+  </div>
+  <section class="column" aria-labelledby="sj-projects">
+    <h2 class="label" id="sj-projects">Projects</h2>
+    <div class="frame projects">
+      <div class="filters" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">UX</button><button type="button" aria-pressed="false">Product</button><button type="button" aria-pressed="false">Research</button><button type="button" aria-pressed="false">Other Works</button></div>
+      <div class="viewport" role="region" tabindex="0" aria-label="Projects canvas" aria-describedby="sj-canvas-hint">
+        <div class="project-plane">
+          <article class="project" data-category="Research" style="--cover-top:19%">
+                <a class="project-open cursor-interaction" href="pages/sketcheye.html" data-project="sketch">
+                  <span class="cover" aria-hidden="true"><img src="assets/sketcheye-hd/b983b75f90e24cc6.webp" alt="" draggable="false"></span>
+                  <span class="note"><span class="note-title">Sketcheye</span><span class="note-type">Robotic drawing</span><span class="note-year">2024–2025</span></span>
+                </a>
+              </article>
+          <p class="empty" role="status" hidden>No projects in this category yet.</p>
+        </div>
+      </div>
+      <div class="canvas-tools">
+        <span id="sj-canvas-hint">Drag to pan</span>
+        <div class="zoom-controls" role="group" aria-label="Canvas zoom">
+          <button class="cursor-interaction" type="button" data-zoom="out" aria-label="Zoom out">−</button>
+          <output class="zoom-level" aria-label="Zoom level">100%</output>
+          <button class="cursor-interaction" type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <button class="cursor-interaction" type="button" data-zoom="fit" aria-label="Fit all projects">Fit</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<section class="detail" data-view="detail" aria-labelledby="sj-detail-title" hidden>
+  <button type="button" class="detail-return cursor-interaction">← Back to board</button>
+  <div class="frame detail-frame">
+    <h2 id="sj-detail-title"></h2>
+    <p class="period"></p>
+    <div class="detail-cover" aria-hidden="true"></div>
+    <p class="detail-description"></p>
+  </div>
+</section>
+<section class="detail profile-page" data-view="profile" id="sj-profile" aria-labelledby="sj-profile-title" hidden>
+  <button type="button" class="detail-return cursor-interaction">← Back to board</button>
+  <div class="frame detail-frame">
+    <img class="portrait" src="assets/shinan.jpg" alt="Shinan Liang giving a thumbs-up by the water at night">
+    <div>
+    <h2 id="sj-profile-title">Shinan Liang</h2>
+    <p class="profile-tagline">Design · Engineering · Exploration</p>
+    <p class="profile-intro">I’m a multidisciplinary designer who enjoys solving problems through design and engineering.</p>
+    <p class="profile-intro">I have a background in architecture and am pursuing a Master of Industrial Design at Georgia Tech. My work brings together user research, prototyping, and engineering across physical spaces, products, and digital experiences.</p>
+        <div class="social" aria-label="Contact">
+          <a class="cursor-interaction" aria-label="LinkedIn" href="https://www.linkedin.com/in/shinan-liang/" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/linkedin.svg"></a>
+          <a class="cursor-interaction" aria-label="Email Shinan at his Gmail address" data-tooltip="shinanl530@gmail.com" href="mailto:shinanl530@gmail.com"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg"></a>
+        </div>
+    </div>
+  </div>
+<div class="credentials">
+  <section class="column" aria-labelledby="sj-resume">
+    <h2 class="label" id="sj-resume">Resume</h2>
+    <div class="frame resume" role="region" aria-label="Resume details">
+      <section>
+        <h3>Education</h3>
+        <article><strong>Georgia Institute of Technology</strong><p>Master of Industrial Design</p><span class="meta">Atlanta, GA · 2026–2028</span></article>
+        <article><strong>Wuhan University</strong><p>Bachelor of Architecture</p><span class="meta">Wuhan, China · 2020–2025<br>GPA 3.74 / 4.0</span></article>
+      </section>
+      <section>
+        <h3>Work experience</h3>
+        <article>
+          <strong>Shanghai Municipal Engineering Design Institute</strong>
+          <p>Assistant Architect</p>
+          <span class="meta">Wuhan, China · Jun–Sep 2024</span>
+          <p class="summary">Developed concepts and technical documentation for commercial and infrastructure projects with multidisciplinary teams.</p>
+        </article>
+        <article>
+          <strong>Zhouli Jinggeng Agricultural Services</strong>
+          <p>Part-time Designer</p>
+          <span class="meta">Shanxi, China · Jun 2023–May 2024</span>
+          <p class="summary">Led the design and implementation of brand identity, graphic materials and spatial layouts.</p>
+        </article>
+      </section>
+    </div>
+  </section>
     <section class="skills-section" aria-labelledby="sj-skills">
       <h2 class="label" id="sj-skills">Skills</h2>
       <div class="frame skills" aria-label="Skill folders">
@@ -545,83 +646,7 @@
         </section>
       </div>
     </section>
-  </div>
-  <section class="column" aria-labelledby="sj-projects">
-    <h2 class="label" id="sj-projects">Projects</h2>
-    <div class="frame projects">
-      <div class="filters" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">UX</button><button type="button" aria-pressed="false">Product</button><button type="button" aria-pressed="false">Research</button><button type="button" aria-pressed="false">Other Works</button></div>
-      <div class="viewport" role="region" tabindex="0" aria-label="Projects canvas" aria-describedby="sj-canvas-hint">
-        <div class="project-plane">
-          <article class="project" data-category="Research" style="--cover-top:19%">
-                <a class="project-open cursor-interaction" href="pages/sketcheye.html" data-project="sketch">
-                  <span class="cover" aria-hidden="true"><img src="assets/sketcheye-hd/b983b75f90e24cc6.webp" alt="" draggable="false"></span>
-                  <span class="note"><span class="note-title">Sketcheye</span><span class="note-type">Robotic drawing</span><span class="note-year">2024–2025</span></span>
-                </a>
-              </article>
-          <p class="empty" role="status" hidden>No projects in this category yet.</p>
-        </div>
-      </div>
-      <div class="canvas-tools">
-        <span id="sj-canvas-hint">Drag to pan</span>
-        <div class="zoom-controls" role="group" aria-label="Canvas zoom">
-          <button class="cursor-interaction" type="button" data-zoom="out" aria-label="Zoom out">−</button>
-          <output class="zoom-level" aria-label="Zoom level">100%</output>
-          <button class="cursor-interaction" type="button" data-zoom="in" aria-label="Zoom in">+</button>
-          <button class="cursor-interaction" type="button" data-zoom="fit" aria-label="Fit all projects">Fit</button>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="column" aria-labelledby="sj-resume">
-    <h2 class="label" id="sj-resume">Resume</h2>
-    <div class="frame resume" role="region" aria-label="Resume details" tabindex="0">
-      <section>
-        <h3>EDUCATION</h3>
-        <article><strong>Georgia Institute of Technology</strong><p>Master of Industrial Design</p><span class="meta">Atlanta, GA · 2026–2028</span></article>
-        <article><strong>Wuhan University</strong><p>Bachelor of Architecture</p><span class="meta">Wuhan, China · 2020–2025<br>GPA 3.74 / 4.0</span></article>
-      </section>
-      <section>
-        <h3>WORK EXPERIENCE</h3>
-        <article>
-          <strong>Shanghai Municipal Engineering Design Institute</strong>
-          <p>Assistant Architect</p>
-          <span class="meta">Wuhan, China · Jun–Sep 2024</span>
-          <p class="summary">Developed concepts and technical documentation for commercial and infrastructure projects with multidisciplinary teams.</p>
-        </article>
-        <article>
-          <strong>Zhouli Jinggeng Agricultural Services</strong>
-          <p>Part-time Designer</p>
-          <span class="meta">Shanxi, China · Jun 2023–May 2024</span>
-          <p class="summary">Led the design and implementation of brand identity, graphic materials and spatial layouts.</p>
-        </article>
-      </section>
-    </div>
-  </section>
 </div>
-<section class="detail" data-view="detail" aria-labelledby="sj-detail-title" hidden>
-  <button type="button" class="detail-return cursor-interaction">← Back to board</button>
-  <div class="frame detail-frame">
-    <h2 id="sj-detail-title"></h2>
-    <p class="period"></p>
-    <div class="detail-cover" aria-hidden="true"></div>
-    <p class="detail-description"></p>
-  </div>
-</section>
-<section class="detail profile-page" data-view="profile" id="sj-profile" aria-labelledby="sj-profile-title" hidden>
-  <button type="button" class="detail-return cursor-interaction">← Back to board</button>
-  <div class="frame detail-frame">
-    <img class="portrait" src="assets/shinan.jpg" alt="Shinan Liang giving a thumbs-up by the water at night">
-    <div>
-    <h2 id="sj-profile-title">Shinan Liang</h2>
-    <p class="profile-tagline">Design · Engineering · Exploration</p>
-    <p class="profile-intro">I’m a multidisciplinary designer who enjoys solving problems through design and engineering.</p>
-    <p class="profile-intro">I have a background in architecture and am pursuing a Master of Industrial Design at Georgia Tech. My work brings together user research, prototyping, and engineering across physical spaces, products, and digital experiences.</p>
-        <div class="social" aria-label="Contact">
-          <a class="cursor-interaction" aria-label="LinkedIn" href="https://www.linkedin.com/in/shinan-liang/" target="_blank" rel="noopener"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/linkedin.svg"></a>
-          <a class="cursor-interaction" aria-label="Email Shinan at his Gmail address" data-tooltip="shinanl530@gmail.com" href="mailto:shinanl530@gmail.com"><img alt="" src="https://cdn.jsdelivr.net/npm/simple-icons@v11.15.0/icons/gmail.svg"></a>
-        </div>
-    </div>
-  </div>
 </section>
 <dialog class="tool-dialog" aria-labelledby="sj-tool-title">
   <h2 id="sj-tool-title"></h2>
