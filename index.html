@@ -517,6 +517,19 @@
 @container portfolio (max-width:850px) {
   #shinan-figjam .credentials {grid-template-columns:100%}
 }
+
+#shinan-figjam [data-project="senso"] {--project-note:#f2d6c9}
+#shinan-figjam .preview-only .project-open {pointer-events:none}
+#shinan-figjam .project-plane {align-content:flex-start;gap:clamp(18px,2vw,42px) 4%}
+#shinan-figjam .project-plane .project {width:30.6%;min-height:150px}
+#shinan-figjam .project-plane .cover {width:72%;top:14%}
+#shinan-figjam .project-plane .cover img {object-position:right center}
+@container portfolio (max-width:1250px) {
+ #shinan-figjam .project-plane .project {width:47%}
+}
+@container portfolio (max-width:600px) {
+ #shinan-figjam .project-plane .project {width:100%}
+}
 </style>
 <div class="board" data-view="board">
   <div class="column">
@@ -547,6 +560,30 @@
                   <span class="note"><span class="note-title">Sketcheye</span><span class="note-type">Robotic drawing</span><span class="note-year">2024–2025</span></span>
                 </a>
               </article>
+          <article class="project preview-only" data-category="UX">
+            <div class="project-open" data-project="scam">
+              <span class="cover"><img src="assets/covers/scam.webp" alt="ScamGo cover" draggable="false"></span>
+              <span class="note"><span class="note-title">ScamGo</span><span class="note-type">Anti-fraud app</span><span class="note-year">2024–2025</span></span>
+            </div>
+          </article>
+          <article class="project preview-only" data-category="Product">
+            <div class="project-open" data-project="patch">
+              <span class="cover"><img src="assets/covers/patch.webp" alt="PatchGrow cover" draggable="false"></span>
+              <span class="note"><span class="note-title">PatchGrow</span><span class="note-type">Urban greening</span><span class="note-year">2021–2025</span></span>
+            </div>
+          </article>
+          <article class="project preview-only" data-category="Research">
+            <div class="project-open" data-project="foco">
+              <span class="cover"><img src="assets/covers/foco.webp" alt="FOCO cover" draggable="false"></span>
+              <span class="note"><span class="note-title">FOCO</span><span class="note-type">Attention training</span><span class="note-year">2025</span></span>
+            </div>
+          </article>
+          <article class="project preview-only" data-category="Product">
+            <div class="project-open" data-project="senso">
+              <span class="cover"><img src="assets/covers/senso.webp" alt="Senso cover" draggable="false"></span>
+              <span class="note"><span class="note-title">Senso</span><span class="note-type">Sensory mask</span></span>
+            </div>
+          </article>
           <p class="empty" role="status" hidden>No projects in this category yet.</p>
         </div>
       </div>
