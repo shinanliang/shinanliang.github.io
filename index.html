@@ -520,15 +520,30 @@
 
 #shinan-figjam [data-project="senso"] {--project-note:#f2d6c9}
 #shinan-figjam .preview-only .project-open {pointer-events:none}
-#shinan-figjam .project-plane {align-content:flex-start;gap:clamp(18px,2vw,42px) 4%}
-#shinan-figjam .project-plane .project {width:30.6%;min-height:150px}
-#shinan-figjam .project-plane .cover {width:72%;top:14%}
-#shinan-figjam .project-plane .cover img {object-position:right center}
-@container portfolio (max-width:1250px) {
- #shinan-figjam .project-plane .project {width:47%}
+/* Two equal photo mounts with ruled captions. */
+#shinan-figjam .project-plane {
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;
+ padding:3.5%;gap:clamp(26px,2.8vw,64px) 4%;
 }
-@container portfolio (max-width:600px) {
- #shinan-figjam .project-plane .project {width:100%}
+#shinan-figjam .project-plane .project {width:auto;height:auto;min-height:0;aspect-ratio:auto}
+#shinan-figjam .project-plane .project-open {display:block;position:relative;text-decoration:none}
+#shinan-figjam .project-plane .cover {
+ position:relative;inset:auto;width:100%;aspect-ratio:3/2;background:#f7f7f6;
+}
+#shinan-figjam .project-plane .cover img {object-fit:contain;object-position:center}
+#shinan-figjam .project-plane .note {
+ position:relative;inset:auto;width:96%;margin:10px auto 0;aspect-ratio:auto;
+ display:grid;grid-template-columns:1fr auto;gap:0 .5em;text-align:left;
+ padding:.65em 1em .8em;font-size:clamp(14px,1.05vw,22px);
+ background:color-mix(in srgb,var(--project-note,var(--note)) 48%,white);
+ box-shadow:0 3px 5px #13233219;transform:rotate(-.65deg);
+}
+#shinan-figjam .project:nth-child(even) .note {transform:rotate(.65deg)}
+#shinan-figjam .project-plane .note-title {grid-column:1/-1;font-size:clamp(21px,1.65vw,36px);border-bottom:1px solid #263c512b;padding-bottom:.22em}
+#shinan-figjam .project-plane :is(.note-type,.note-year) {font-size:inherit;margin-top:.42em}
+#shinan-figjam .project-plane .empty {grid-column:1/-1}
+@container portfolio (max-width:760px) {
+ #shinan-figjam .project-plane {grid-template-columns:1fr}
 }
 </style>
 <div class="board" data-view="board">
@@ -893,7 +908,9 @@
     });
     plane.querySelector('.empty').hidden = !!plane.querySelector('.project:not([hidden])');
     view.x = view.y = 0;
-    fit();
+    fitting = false;
+    view.scale = 1;
+    draw();
   }));
 
   root.querySelectorAll('[data-icon-fallback]').forEach(icon => {
