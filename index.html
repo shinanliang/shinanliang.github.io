@@ -467,11 +467,11 @@
 #shinan-figjam .filters button {cursor:pointer;border:1px solid transparent;border-radius:5px;background:white;padding:.46em .68em;font-size:clamp(12px,.94cqw,20px)}
 #shinan-figjam .filters button:hover {background:#f4f6f8}
 #shinan-figjam .filters button[aria-pressed=true]{background:#e4f2ff;border-color:#b6d3eb;color:#143e61}
-#shinan-figjam .project-plane {padding:clamp(22px,4cqw,90px) 7%}
-#shinan-figjam .project-plane .project {height:auto;aspect-ratio:1.65;min-height:180px}
-#shinan-figjam .project-plane .note {width:max(110px,32%);min-height:0;aspect-ratio:1}
-#shinan-figjam .project-plane .cover {width:79%;top:12%}
-#shinan-figjam .empty {color:#626e78;text-align:center}
+#shinan-figjam .project-plane {min-height:100%;padding:clamp(20px,2.6cqw,60px) 5%;display:flex;flex-wrap:wrap;align-content:flex-start;gap:3cqw 6%}
+#shinan-figjam .project-plane .project {width:47%;height:auto;aspect-ratio:1.76;min-height:145px}
+#shinan-figjam .project-plane .note {width:max(110px,38%);min-height:0;aspect-ratio:1}
+#shinan-figjam .project-plane .cover {width:74%;top:12%}
+#shinan-figjam .empty {width:100%;color:#626e78;text-align:center}
 
 #shinan-figjam .social {justify-content:flex-start;gap:12px}
 #shinan-figjam .profile-page .detail-frame {display:flex;align-items:center;gap:5vw}
@@ -481,6 +481,20 @@
 @media(max-width:720px){
  #shinan-figjam .profile-page .detail-frame {flex-direction:column;align-items:flex-start}
  #shinan-figjam .portrait {width:min(100%,340px)}
+}
+
+/* The side columns set the board height; project cards stay inside the viewport. */
+@container portfolio (min-width:761px) {
+  #shinan-figjam .board {align-items:stretch}
+  #shinan-figjam .board > .column {display:flex;flex-direction:column}
+  #shinan-figjam .column > .label {align-self:flex-start}
+  #shinan-figjam .skills-section {display:flex;flex-direction:column;flex:1}
+  #shinan-figjam .skills-section .label {align-self:flex-start}
+  #shinan-figjam .skills {flex:1}
+  #shinan-figjam .projects, #shinan-figjam .resume {height:auto;flex:1 0 var(--panel-height)}
+}
+@container portfolio (max-width:1050px) {
+  #shinan-figjam .project-plane .project {width:min(100%,320px)}
 }
 </style>
 <div class="board" data-view="board">
