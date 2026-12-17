@@ -669,18 +669,20 @@
     profile.hidden = false;
     profileBack.focus();
   }
-  profileLink.addEventListener('click', event => {
-    event.preventDefault();
-    showProfile();
-  });
-  if (location.hash === '#sj-profile') showProfile();
-  profileBack.addEventListener('click', () => {
+  function syncProfile() {
     if (location.hash === '#sj-profile') {
-      history.replaceState(null, '', location.pathname + location.search);
+      showProfile();
+      window.scrollTo(0, 0);
+    } else if (!profile.hidden) {
+      profile.hidden = true;
+      board.hidden = false;
+      profileLink.focus();
     }
-    profile.hidden = true;
-    board.hidden = false;
-    profileLink.focus();
+  }
+  window.addEventListener('hashchange', syncProfile);
+  syncProfile();
+  profileBack.addEventListener('click', () => {
+    location.hash = '';
   });
   const viewport = root.querySelector('.viewport');
   const plane = viewport.querySelector('.project-plane');
